@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Irving Acosta">
+<meta name="description" content="Portafolio personal de Norelle Delgado">
+<title>Norelle Delgado | Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-scene">
+  <canvas id="aurora" aria-hidden="true"></canvas>
+  <div class="background-grid"></div>
+  <div class="background-grain"></div>
+</div>
+
+<header class="site-header">
+  <div class="navigation-container">
+    <a href="#inicio" class="logo-text">Norelle Delgado<span>.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+    <nav class="main-navigation" id="main-navigation">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+      <a href="#formacion" class="nav-link">Formación</a>
+      <a href="#proyectos" class="nav-link">Proyectos</a>
+      <a href="#galeria" class="nav-link">Galería</a>
+      <a href="#habilidades" class="nav-link">Habilidades</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+      <a href="#curriculum" class="nav-cv-button">Mi CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero-section" id="inicio">
+  <div class="section-container hero-container">
+    <div class="hero-photo">
+      <div class="photo-ring"></div>
+      <div class="photo-glow"></div>
+      <div class="photo-blob">
+        <img src="img/irving.png" alt="Irving Acosta" width="520" height="620">
+        <span class="photo-fallback">IA</span>
+      </div>
+      <span class="photo-chip chip-one">&lt;/&gt; HTML · CSS · JS</span>
+      <span class="photo-chip chip-two">Líder de proyectos</span>
+    </div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">ESTUDIANTE · Ciencia · INGENIERÍA</span>
+     
+      <h1 class="name">Norelle Delgado</h1>
+      <p class="hero-role">Aprender algo nuevo es solo el comienzo </p>
+      
+      <p class="hero-secondary-text">Me gusta explorar herramientas, enfrentar desafíos y convertir los conocimientos en proyectos que reflejen lo que soy capaz de hacer.</p>
+      <div class="hero-socials">
+        <a href="mailto:irvingacosta414@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="https://www.linkedin.com/in/irving-acosta" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM10 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.4 2.600 4.400 6V21h-4v-5.200c0-1.300 0-2.800-1.700-2.800s-2 1.300-2 2.700V21h-4z"/></svg></a>
+      </div>
+      <div class="hero-actions">
+        <a href="#proyectos" class="button button-primary">Explorar proyectos</a>
+        <a href="#contacto" class="button button-secondary">Contáctame</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-container hero-stats">
+    <div><strong>05</strong><span>Proyectos<br>destacados</span></div>
+    <div><strong>02</strong><span>Certificaciones<br>obtenidas</span></div>
+    <div><strong>B2</strong><span>Nivel de<br>inglés</span></div>
+    <div><strong>06</strong><span>Áreas de<br>habilidades</span></div>
+  </div>
+</section>
+
+<section class="about-section section-spacing" id="sobre-mi">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">01 / SOBRE MÍ</span>
+      <h2>Aprender, explorar y convertir ideas en realidad.</h2>
+    </div></div>
+    <div class="about-content">
+      <div class="about-main-text">
+        <p class="about-highlight">Soy estudiante con una visión orientada al aprendizaje, la ciencia y el servicio a los demás. Aspiro a construir un futuro en el que mis conocimientos puedan generar un impacto positivo.</p>
+        <p>Soy egresada del Bachiller en Ciencias del Instituto Fermín Naudeau y becaria del Programa ¡Supérate! Fundación JUPÁ. A lo largo de mi formación he participado en Hackathon, Expologro, ExpoTech y diversas iniciativas comunitarias, experiencias que me han permitido ampliar mis conocimientos en tecnología e inglés, desarrollar nuevas habilidades y fortalecer mi capacidad de liderazgo y comunicación.</p>
+
+<p>Me considero una persona con iniciativa, curiosidad y disposición para aprender y asumir nuevos desafíos. Disfruto trabajar en equipo, explorar nuevas ideas y contribuir positivamente a mi entorno.</p>
+    
+      </div>
+      <div class="about-details">
+        <center><h2>Lo que me inspira:</h2></center>
+        <article class="about-detail-card"><span class="detail-number">01</span><h3>Ciencia y salud</h3><p>Mi interés por comprender el cuerpo humano y descubrir el mundo de la medicina.</p></article>
+        <article class="about-detail-card"><span class="detail-number">02</span><h3>Aprendizaje continuo</h3><p>Mi motivación por explorar nuevos conocimientos y desarrollar mis capacidades.</p></article>
+        <article class="about-detail-card"><span class="detail-number">03</span><h3>Servicio a los demás</h3><p>Compartir ideas, organizar tareas y contribuir al cumplimiento de objetivos comunes.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="education-section section-spacing" id="formacion">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">02 / FORMACIÓN</span>
+      <h2>Una base para seguir creciendo.</h2>
+    </div></div>
+    <div class="education-timeline">
+      <article class="education-item">
+        <div class="education-date">2024 — 2026</div>
+        <div class="education-marker"></div>
+        <div class="education-information">
+          <span class="education-category">EDUCACIÓN SECUNDARIA</span>
+          <h3>Bachiller en Ciencias</h3>
+          <p>Instituto Fermín Naudeau</p>
+          <span class="education-location">Panamá, Panamá</span>
+        </div>
+      </article>
+      <article class="education-item">
+        <div class="education-date">2024 — ACTUALIDAD</div>
+        <div class="education-marker"></div>
+        <div class="education-information">
+          <span class="education-category">PROGRAMA FORMATIVO</span>
+          <h3>Programa ¡Supérate!</h3>
+          <p>¡Supérate! JUPÁ</p>
+          <span class="education-location">Panamá, Panamá</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="projects-section section-spacing" id="proyectos">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">03 / PROYECTOS</span>
+      <h2>Ideas que toman forma a través de la acción.</h2>
+    </div></div>
+    <div class="projects-introduction">
+      <p>Cada proyecto representa una oportunidad para aprender, experimentar, colaborar y convertir conocimientos en experiencias prácticas.</p>
+      <span class="projects-count">05 PROYECTOS DESTACADOS</span>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-card-top"><span class="project-number">01</span><span class="project-year">2026 — ACTUALIDAD</span></div>
+        <span class="project-category">EXPO TECH · PROGRAMA ¡SUPÉRATE!</span>
+        <h3>Proyecto Thinking</h3><h4>Programador principal y líder técnico</h4>
+        <p>Coordino el desarrollo técnico del proyecto y distribuyo responsabilidades dentro del equipo. Participo en la construcción de funcionalidades mediante HTML, CSS y JavaScript.</p>
+        <p>También colaboro en la organización del trabajo con GitHub y GitHub Pages, el diseño de la plataforma y la mejora de la experiencia de usuario.</p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Liderazgo</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-card-top"><span class="project-number">02</span><span class="project-year">2025</span></div>
+        <span class="project-category">PROYECTO ACADÉMICO</span>
+        <h3>Juego Matemático Innovador</h3><h4>Líder de proyecto</h4>
+        <p>Lideré un equipo para desarrollar un juego matemático, organizando las actividades y distribuyendo responsabilidades.</p>
+        <p>La experiencia fortaleció mis habilidades de coordinación, comunicación, pensamiento lógico y resolución de problemas.</p>
+        <div class="project-tags"><span>Matemáticas</span><span>Liderazgo</span><span>Creatividad</span><span>Trabajo en equipo</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-card-top"><span class="project-number">03</span><span class="project-year">2025</span></div>
+        <span class="project-category">EXPO DE LOGROS · ¡SUPÉRATE!</span>
+        <h3>Thinking — Desarrollo Web</h3><h4>Desarrollador web</h4>
+        <p>Participé en el desarrollo de funcionalidades de la plataforma utilizando HTML, CSS y JavaScript.</p>
+        <p>Colaboré en el diseño de la página mediante Framer, la propuesta tecnológica inicial y el diseño y animación de la mascota del proyecto.</p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Framer</span><span>Diseño</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-card-top"><span class="project-number">04</span><span class="project-year">2024</span></div>
+        <span class="project-category">HACKATHON · ¡SUPÉRATE!</span>
+        <h3>Help Cats</h3><h4>Líder de proyecto</h4>
+        <p>Lideré el equipo encargado de desarrollar la propuesta de una aplicación, organizando los roles y coordinando las actividades.</p>
+        <p>Colaboré en la lógica de la aplicación mediante Microsoft Power Apps y en la navegación entre sus pantallas.</p>
+        <div class="project-tags"><span>Power Apps</span><span>Organización</span><span>Aplicaciones</span><span>Coordinación</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-card-top"><span class="project-number">05</span><span class="project-year">2024</span></div>
+        <span class="project-category">YORK INTERNATIONAL SCHOOL</span>
+        <h3>Evento Navideño Interactivo</h3><h4>Colaborador</h4>
+        <p>Participé en la creación de actividades recreativas y educativas dirigidas a estudiantes de segundo grado.</p>
+        <p>Utilicé el inglés como idioma principal de comunicación y desarrollé habilidades de creatividad, colaboración y adaptación a nuevos entornos.</p>
+        <div class="project-tags"><span>Inglés</span><span>Creatividad</span><span>Comunicación</span><span>Colaboración</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section section-spacing" id="galeria">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">04 / GALERÍA</span>
+      <h2>Un vistazo a lo que he creado.</h2>
+    </div></div>
+    <div class="gallery-introduction">
+      <p>Imágenes de proyectos, experiencias académicas y actividades en las que he participado.</p>
+      <span>VISUAL ARCHIVE / 2024 — 2026</span>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item gallery-item-large"><div class="gallery-image-container"><img src="img/proyectos/proyecto-1.jpg" alt="Proyecto Thinking" loading="lazy"><span class="gallery-image-number">01</span></div><figcaption><span>PROYECTO THINKING</span><span>2026</span></figcaption></figure>
+      <figure class="gallery-item"><div class="gallery-image-container"><img src="img/proyectos/proyecto-2.jpg" alt="Juego Matemático Innovador" loading="lazy"><span class="gallery-image-number">02</span></div><figcaption><span>JUEGO MATEMÁTICO</span><span>2025</span></figcaption></figure>
+      <figure class="gallery-item"><div class="gallery-image-container"><img src="img/proyectos/proyecto-3.jpg" alt="Desarrollo web de Thinking" loading="lazy"><span class="gallery-image-number">03</span></div><figcaption><span>DESARROLLO WEB</span><span>2025</span></figcaption></figure>
+      <figure class="gallery-item"><div class="gallery-image-container"><img src="img/proyectos/proyecto-4.jpg" alt="Proyecto Help Cats" loading="lazy"><span class="gallery-image-number">04</span></div><figcaption><span>HELP CATS</span><span>2024</span></figcaption></figure>
+    </div>
+    <p class="gallery-note">Las imágenes se pueden reemplazar por fotografías propias de cada proyecto.</p>
+  </div>
+</section>
+
+<section class="skills-section section-spacing" id="habilidades">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">05 / CAPACIDADES</span>
+      <h2>Herramientas para convertir ideas en resultados.</h2>
+    </div></div>
+    <div class="skills-introduction"><p>Combino conocimientos tecnológicos, pensamiento analítico y habilidades interpersonales para afrontar distintos desafíos.</p></div>
+    <div class="skills-grid">
+      <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">01</div><h3>Desarrollo y tecnología</h3><p>Conocimientos fundamentales para construir y gestionar proyectos tecnológicos.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>GitHub</span><span>Supabase</span></div></article>
+      <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">02</div><h3>Productividad digital</h3><p>Manejo de herramientas para organizar información, desarrollar documentos y trabajar de manera eficiente.</p><div class="skill-tags"><span>Excel intermedio</span><span>Word</span><span>PowerPoint</span><span>Outlook</span><span>Google Workspace</span><span>Canva</span></div></article>
+      <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">03</div><h3>Inteligencia artificial</h3><p>Uso de herramientas de inteligencia artificial como apoyo para investigar, aprender, resolver problemas y mejorar la productividad.</p><div class="skill-tags"><span>Investigación</span><span>Productividad</span><span>Aprendizaje</span><span>Resolución de problemas</span></div></article>
+      <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">04</div><h3>Habilidades interpersonales</h3><p>Capacidad para comunicar ideas, colaborar con otras personas y contribuir al trabajo en equipo.</p><div class="skill-tags"><span>Comunicación efectiva</span><span>Oratoria</span><span>Trabajo en equipo</span><span>Liderazgo</span><span>Adaptabilidad</span><span>Organización</span></div></article>
+      <article class="skill-card"><span class="skill-number">05</span><div class="skill-icon">05</div><h3>Pensamiento y análisis</h3><p>Interés por analizar situaciones, comprender problemas y desarrollar soluciones mediante el razonamiento.</p><div class="skill-tags"><span>Pensamiento lógico</span><span>Pensamiento crítico</span><span>Resolución de problemas</span><span>Creatividad</span></div></article>
+      <article class="skill-card"><span class="skill-number">06</span><div class="skill-icon">06</div><h3>Desarrollo personal</h3><p>Compromiso con la responsabilidad, la iniciativa y el crecimiento mediante el aprendizaje continuo.</p><div class="skill-tags"><span>Responsabilidad</span><span>Proactividad</span><span>Gestión del tiempo</span><span>Iniciativa</span><span>Aprendizaje continuo</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="languages-section section-spacing" id="idiomas">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">06 / COMUNICACIÓN</span>
+      <h2>Comunicar también abre oportunidades.</h2>
+    </div></div>
+    <div class="languages-grid">
+      <article class="language-card"><span class="language-code">ES</span><div class="language-information"><h3>Español</h3><p>Idioma nativo</p></div><span class="language-level">NATIVO</span></article>
+      <article class="language-card"><span class="language-code">EN</span><div class="language-information"><h3>Inglés</h3><p>Nivel B2</p></div><span class="language-level">B2</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="certifications-section section-spacing" id="certificaciones">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">07 / CERTIFICACIONES</span>
+      <h2>Conocimientos respaldados por certificaciones.</h2>
+    </div></div>
+    <div class="certifications-list">
+      <article class="certification-item"><div class="certification-number">01</div><div class="certification-information"><span class="certification-issuer">CERTIPORT · A PEARSON VUE</span><h3>Microsoft Office Specialist: Excel Associate</h3><p>Microsoft Office 2019</p></div><div class="certification-date">MAYO 2026</div></article>
+    S
+
+      <article class="certification-item"><div class="certification-number">02</div><div class="certification-information"><span class="certification-issuer">ETS</span><h3>TOEIC</h3><p>Certificación de evaluación del idioma inglés.</p></div><div class="certification-date">NOVIEMBRE 2026</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="resume-section section-spacing" id="curriculum">
+  <div class="section-container">
+    <div class="resume-panel">
+      <div class="resume-panel-content">
+        <span class="section-index">08 / CURRÍCULUM</span>
+        <h2>Mi trayectoria, en un documento.</h2>
+        <p>Conoce más sobre mi formación académica, certificaciones, habilidades y experiencias en proyectos.</p>
+        <a href="docs/CV-Irving-Acosta.pdf" class="button button-primary" download>Descargar currículum <span class="button-icon">↗</span></a>
+        <span class="resume-file-note">PDF · CV-Irving-Acosta</span>
+      </div>
+      <div class="resume-panel-visual">
+        <div class="resume-document">
+          <div class="document-top-line"></div>
+          <span class="document-label">CURRICULUM VITAE</span>
+          <div class="document-profile">
+            <div class="document-avatar">IA</div>
+            <div><span class="document-name">IRVING ACOSTA</span><span class="document-role">STUDENT · TECHNOLOGY · FUTURE ENGINEERING</span></div>
+          </div>
+          <div class="document-line document-line-long"></div><div class="document-line document-line-medium"></div>
+          <div class="document-mini-heading">EDUCATION</div>
+          <div class="document-line document-line-long"></div><div class="document-line document-line-short"></div>
+          <div class="document-mini-heading">EXPERIENCE &amp; PROJECTS</div>
+          <div class="document-line document-line-long"></div><div class="document-line document-line-medium"></div><div class="document-line document-line-short"></div>
+          <div class="document-bottom"><span>IRVING ACOSTA</span><span>2026</span></div>
+        </div>
+        <span class="resume-floating-label">PDF / 01</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section section-spacing" id="contacto">
+  <div class="section-container">
+    <div class="section-heading"><div class="section-heading-content">
+      <span class="section-index">09 / CONTACTO</span>
+      <h2>Las buenas ideas comienzan conversando.</h2>
+    </div></div>
+    <div class="contact-content">
+      <div class="contact-description">
+        <p>Estoy abierto a conectar con personas, aprender de nuevas experiencias y colaborar en proyectos que representen nuevos desafíos.</p>
+        <span class="contact-status"><span class="status-indicator"></span>DISPONIBLE PARA CONECTAR</span>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:irvingacosta414@gmail.com" class="contact-link"><span class="contact-link-label">CORREO ELECTRÓNICO</span><span class="contact-link-value">irvingacosta414@gmail.com</span><span class="contact-link-arrow">↗</span></a>
+        <a href="https://www.linkedin.com/in/irving-acosta" class="contact-link" target="_blank" rel="noopener noreferrer"><span class="contact-link-label">LINKEDIN</span><span class="contact-link-value">Irving Acosta</span><span class="contact-link-arrow">↗</span></a>
+      </div>
+    </div>
+    <div class="contact-bottom-line"><span>¿TIENES UNA IDEA?</span><span>HABLEMOS.</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-container">
+    <div class="footer-main">
+      <a href="#inicio" class="footer-logo">Irving Acosta<span>.</span></a>
+      <p>Aprender, crear y transformar ideas en soluciones.</p>
+      <a href="#inicio" class="back-to-top">VOLVER ARRIBA ↑</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Irving Acosta. Todos los derechos reservados.</span>
+      <span class="footer-built">DISEÑADO Y DESARROLLADO CON INTENCIÓN.</span>
+      <span class="footer-code">FIN DEL PORTAFOLIO</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
